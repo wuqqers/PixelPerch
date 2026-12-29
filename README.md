@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="package/content/Assets/logo.png" width="88" alt="PixelPerch's logo">
+<img src="package/content/Assets/logo.png" width="88" alt="PixelPerch+'s logo">
 
-# PixelPerch
+# PixelPerch+
 
 **A Dynamic Island, a glass dock, and its own Start, Search and Alt+Tab for Windows 11 and 10.<br>One 3 MB file, written in Rust.**
 
@@ -18,7 +18,7 @@
 
 </div>
 
-PixelPerch sits at the top of your screen as a small pill with the time. Point
+PixelPerch+ sits at the top of your screen as a small pill with the time. Point
 at it and it opens: music, search, clipboard history, notes, reminders, quick
 settings and more. Switch on the rest if you like it, one by one: a glass dock
 in the place of the taskbar, and a Start, a Search and an Alt+Tab of its own.
@@ -43,7 +43,7 @@ in the place of the taskbar, and a Start, a Search and an Alt+Tab of its own.
 
 New in 1.4.2: **[Start, Search and Alt+Tab](#its-own-start-search-and-alttab)**. All three are off until you switch them on.
 
-<a href="https://discord.gg/wv94T8DtTW"><img src="docs/pictures/discord.png" alt="Join our Discord: get help, show your desktop, and build PixelPerch with us"></a>
+<a href="https://discord.gg/wv94T8DtTW"><img src="docs/pictures/discord.png" alt="Join our Discord: get help, show your desktop, and build PixelPerch+ with us"></a>
 
 > **Free here on GitHub, forever.** The Microsoft Store version costs a one-time
 > **1.99 USD**. It is the same app with the same features and the same updates.
@@ -93,7 +93,7 @@ has its own settings.
 
 ### From the Microsoft Store (1.99 USD)
 
-Open [PixelPerch in the Microsoft Store](https://apps.microsoft.com/detail/9P2959VB9726)
+Open [PixelPerch+ in the Microsoft Store](https://apps.microsoft.com/detail/9P2959VB9726)
 and click **Get** or **Install**. Windows shows no warning, and the Store keeps
 it up to date.
 
@@ -110,10 +110,10 @@ it up to date.
    the island. With **No**, everything else still works, and you can allow it
    later in the Notifications tab.
 
-That's all. PixelPerch starts right away, and again each time you sign in. You
+That's all. PixelPerch+ starts right away, and again each time you sign in. You
 can switch that off in Settings.
 
-**Türkçe anlatım (video, 4,5 dakika):** [Ebrar Bigeç, kurulumdan kaldırmaya kadar PixelPerch'i gösteriyor](https://www.youtube.com/watch?v=YzYTLvBZ9Z8).
+**Türkçe anlatım (video, 4,5 dakika):** [Ebrar Bigeç, kurulumdan kaldırmaya kadar PixelPerch+'i gösteriyor](https://www.youtube.com/watch?v=YzYTLvBZ9Z8).
 A guide in Turkish by Ebrar Bigeç: installing it, the island, the dock, themes and removing it.
 
 <img src="docs/pictures/setup.png" width="520" alt="The setup window">
@@ -123,7 +123,7 @@ A guide in Turkish by Ebrar Bigeç: installing it, the island, the dock, themes 
 
 Windows lets an app read notifications only if the app belongs to a *package*,
 and takes a package only if it trusts the certificate that signed it.
-PixelPerch carries a tiny package with its own certificate. Adding the
+PixelPerch+ carries a tiny package with its own certificate. Adding the
 certificate to this PC's "Trusted People" needs an administrator's Yes. The key
 behind the certificate signed this one package and was then destroyed, so
 nothing else can be signed with it. Uninstalling takes both away again.
@@ -143,8 +143,8 @@ settings stay in a `data` folder beside it, and updates replace it where it is.
 
 ## The island
 
-Point at the pill to open it. Right-click PixelPerch's icon near the clock for
-Settings. Every tab can be switched on or off there. PixelPerch speaks 13
+Point at the pill to open it. Right-click PixelPerch+'s icon near the clock for
+Settings. Every tab can be switched on or off there. PixelPerch+ speaks 13
 languages: English, Deutsch, Español, Français, हिन्दी, 日本語, 한국어, Português
 (Brasil), Русский, Türkçe, Tiếng Việt, 简体中文 and עברית. It follows Windows, or pick one
 in **Settings, General**.
@@ -197,7 +197,7 @@ one, or follow the mouse.
 | Space on a file in Explorer | Preview |
 | Win+1 to Win+9 | The dock's apps, while the dock is on |
 | Windows key, Win+S | The dock's own Start and Search, once you choose them |
-| Alt+Tab | PixelPerch's own, once you choose it: arrows move, Delete closes the window, Esc leaves everything as it was |
+| Alt+Tab | PixelPerch+'s own, once you choose it: arrows move, Delete closes the window, Esc leaves everything as it was |
 
 Search and screenshots can have other keys, or none, in Settings. Alt+Space
 normally opens a window's menu; that comes back when you pick another key.
@@ -214,10 +214,10 @@ type, the line above says what was understood.
 | report friday 10am | next Friday at 10:00 |
 | tea in 5 min | five minutes from now |
 | 明天下午3点开会 · 明日15時に会議 · 내일 오후 3시 회의 | tomorrow at 15:00 ("meeting") |
-| yarın saat 3'te toplantı | the same, when PixelPerch is in Turkish |
+| yarın saat 3'te toplantı | the same, when PixelPerch+ is in Turkish |
 
 Times can be written in English, Chinese, Japanese and Korean, and in Turkish when
-that is PixelPerch's language.
+that is PixelPerch+'s language.
 
 Days with a reminder have a dot. If the island is hidden at that time, for
 example behind a game, you hear the sound and see the reminder afterwards. If
@@ -228,8 +228,8 @@ the PC was off, you see it at the next start.
 The Calendar tab can show the events of Google Calendar, Outlook or Todoist
 too, each calendar with a colour of its own. In **Settings, Calendar**, pick
 where your calendar is, follow the three steps to copy its secret link, and
-press **Paste link**: PixelPerch checks it at once and says how many events it
-found. There is no sign-in, and PixelPerch only reads the calendar, every half
+press **Paste link**: PixelPerch+ checks it at once and says how many events it
+found. There is no sign-in, and PixelPerch+ only reads the calendar, every half
 hour. Ten minutes before an event, the island says so; that can be switched
 off on the same page.
 
@@ -307,18 +307,18 @@ All three are off at first, and Windows' own stay until you choose these.
 | **Start** (Settings, Taskbar, **Start opens**): your desktop's picture with the time, the song that plays, pinned apps on tiles in their own colours, what you installed lately, all apps by letter, and what you opened last. Typing searches.<br>![Start](docs/pictures/start.png) | **Power and account**: the round buttons grow into Lock, Sleep, Hibernate, Shut down and Restart, and into your account with **Sign out**. The Windows key opens this Start too.<br>![The power buttons in Start](docs/pictures/start-power.png) |
 | **Search** (Settings, Taskbar, **Search opens**): a bar in the middle of the screen that grows with what it finds, for apps, files and settings. It keeps its own history (the last 10 things, with **Clear** and an × on each), and Win+S opens it too.<br>![Search on the dock](docs/pictures/dock-search.png) | **Alt+Tab** (Settings, General, **Alt+Tab shows**): your windows glide past as live pictures, the chosen one large in the middle.<br>![Alt+Tab](docs/pictures/alt-tab.png) |
 
-Right-click PixelPerch's tray icon to switch between the Windows taskbar
-and PixelPerch's dock.
+Right-click PixelPerch+'s tray icon to switch between the Windows taskbar
+and PixelPerch+'s dock.
 
 Drag apps to reorder them. Drop a file on an app to open it there.
 Right-click the Start button for Windows' quick links menu (as Win+X), and an
 app for its Jump List (recent items and tasks), plus **End task** when it is on in Windows' settings. To get
-Windows' own taskbar back, right-click the dock or PixelPerch's tray icon.
+Windows' own taskbar back, right-click the dock or PixelPerch+'s tray icon.
 Right-clicking the dock also gives Windows' Task Manager, Settings, Pause
 notch, Restart and Quit,
 so the tray icon can be switched off in **Settings, General** while the dock
 is on; with the dock off the icon stays, since it is then the way to Settings
-and Quit. If PixelPerch
+and Quit. If PixelPerch+
 ever stops unexpectedly, Windows' taskbar comes back by itself.
 
 ## File preview
@@ -337,7 +337,7 @@ Microsoft checks each one first.
 
 **From the Microsoft Store:** the Store updates it.
 
-**With the setup file:** PixelPerch looks for a new version here on GitHub
+**With the setup file:** PixelPerch+ looks for a new version here on GitHub
 every hour. When there is one, an **Update** button shows in the island.
 One click puts it in place, and your settings stay. Nothing is installed without that click, and only
 updates signed with this project's own key are accepted.
@@ -347,7 +347,7 @@ General**.
 
 ## Uninstall
 
-**Windows Settings, Apps, Installed apps, PixelPerch, Uninstall.** You can keep
+**Windows Settings, Apps, Installed apps, PixelPerch+, Uninstall.** You can keep
 your settings and history, or delete them too. The copy from the Store always
 takes them with it, screenshots too, so copy the ones you want to keep first.
 
@@ -372,13 +372,13 @@ As with any website, these services see your internet address. The whole
 
 A backup: **Settings, Data & about, Export** puts your settings, notes, tasks, reminders and health data and
 reminders into one file, and **Restore** brings them back, on another PC too.
-PixelPerch then starts again. What you had before stays in `data\before-restore`.
+PixelPerch+ then starts again. What you had before stays in `data\before-restore`.
 Clipboard history, screen time and calendar links aren't in the file. If you keep
 screen time for longer now than the backup says, that stays. Keep the file safe:
 anyone who has it can read the notes in it.
 
 Everything is in the `data` folder next to `pixelperch.exe`. Unless you chose
-another folder, that is `%LOCALAPPDATA%\Programs\PixelPerch\data`. The copy from
+another folder, that is `%LOCALAPPDATA%\Programs\PixelPerch+\data`. The copy from
 the Store has a folder of its own, which **Settings, Data & about** opens.
 
 | What | Where |
@@ -434,7 +434,7 @@ You need [Rust](https://rustup.rs) with the Visual Studio C++ build tools.
 
 ```powershell
 git clone https://github.com/Rover1218/PixelPerch
-cd PixelPerch
+cd PixelPerch+
 cargo test
 cargo build --release
 ```
@@ -445,7 +445,7 @@ it is the setup. How the code is put together and how releases are made is in
 
 ## Contributing
 
-Want to help? Thank you! Come and talk to us on [Discord](https://discord.gg/wv94T8DtTW), about PixelPerch and
+Want to help? Thank you! Come and talk to us on [Discord](https://discord.gg/wv94T8DtTW), about PixelPerch+ and
 new projects too. No plugins, and please ask before you build a new tab: we'll
 usually say no. Here is how it works:
 
@@ -462,7 +462,7 @@ usually say no. Here is how it works:
 
 ## Sponsors
 
-PixelPerch is free here and stays free. If you or your company want to help pay
+PixelPerch+ is free here and stays free. If you or your company want to help pay
 for the work, you can
 [sponsor it on GitHub](https://github.com/sponsors/Rover1218). If you
 want, your name (from $100 a month) or your logo (from $500 a month) goes here
@@ -474,5 +474,5 @@ Sponsors don't decide what gets built: see [GOVERNANCE.md](GOVERNANCE.md).
 
 [MIT](LICENSE). The logos in `res/brands` belong to their owners and are only
 used to point to their services; see
-[res/brands/LICENSE.txt](res/brands/LICENSE.txt). PixelPerch has nothing to do
+[res/brands/LICENSE.txt](res/brands/LICENSE.txt). PixelPerch+ has nothing to do
 with Microsoft, Apple or any of the services it links to.

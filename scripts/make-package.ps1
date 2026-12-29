@@ -4,7 +4,7 @@
 #
 #   powershell -ExecutionPolicy Bypass -File scripts\make-package.ps1
 #
-# Every PC with PixelPerch trusts the package's certificate. Its key is made
+# Every PC with PixelPerch+ trusts the package's certificate. Its key is made
 # here, signs this one package and is destroyed again, so nobody can ever sign
 # anything else with it. The price: a new package has a new certificate, and
 # everybody has to say Yes to it once more. Windows 10's and ARM's packages
@@ -40,7 +40,7 @@ $made = foreach ($kind in $kinds) {
     } finally { Remove-Item -Recurse -Force $from }
 }
 
-$cert = New-SelfSignedCertificate -Type Custom -Subject 'CN=PixelPerch Dev' -KeyUsage DigitalSignature -KeyExportPolicy NonExportable -FriendlyName 'PixelPerch' `
+$cert = New-SelfSignedCertificate -Type Custom -Subject 'CN=PixelPerch+ Dev' -KeyUsage DigitalSignature -KeyExportPolicy NonExportable -FriendlyName 'PixelPerch+' `
     -NotAfter (Get-Date).AddYears(20) -CertStoreLocation Cert:\CurrentUser\My -TextExtension @('2.5.29.37={text}1.3.6.1.5.5.7.3.3', '2.5.29.19={text}')
 try {
     foreach ($msix in $made) {

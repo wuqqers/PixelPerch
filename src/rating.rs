@@ -12,7 +12,7 @@ use crate::kept;
 use crate::log;
 use crate::store::STORE;
 
-/// Where a click on the question goes: PixelPerch's own rating window in the
+/// Where a click on the question goes: PixelPerch+'s own rating window in the
 /// Store app, or its page on GitHub, which has the star.
 pub const PAGE: &str = if STORE { "ms-windows-store://review/?ProductId=9P2959VB9726" } else { "https://github.com/Rover1218/PixelPerch" };
 /// Days with the island opened before it asks.

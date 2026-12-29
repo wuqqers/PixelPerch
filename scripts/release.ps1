@@ -49,7 +49,7 @@ try {
     $log = Join-Path $root 'CHANGELOG.md'
     $changes = ([IO.File]::ReadAllText($log)) -replace "`r`n", "`n"
     if ($changes -notmatch "(?m)^# $([regex]::Escape($Version)) \(") {
-        $words = if ($Notes) { $Notes } else { "PixelPerch $Version" }
+        $words = if ($Notes) { $Notes } else { "PixelPerch+ $Version" }
         $entry = "# $Version ($(Get-Date -Format 'yyyy-MM-dd'))`n`n$(($words -replace "`r`n", "`n").Trim())`n`n"
         $first = ([regex]'(?m)^# \d').Match($changes)
         if (-not $first.Success) { throw 'CHANGELOG.md has no version in it' }
@@ -77,15 +77,15 @@ try {
         $zip = Join-Path $dist "PixelPerch-portable-$($kind.Name).zip"
         $box = Join-Path $dist 'portable'
         Remove-Item -Recurse -Force $box -ErrorAction SilentlyContinue
-        New-Item -ItemType Directory -Force "$box\PixelPerch" | Out-Null
+        New-Item -ItemType Directory -Force "$box\PixelPerch+" | Out-Null
         # Named as the app, not as a setup (see src\setup\identity.rs): else
         # Windows never gives it notifications (#253).
         $latin = [Text.Encoding]::GetEncoding(28591)
         $program = $latin.GetString([IO.File]::ReadAllBytes((Join-Path $root $kind.Exe)))
         $asSetup = 'packageName="PixelPerch.SetupApp"'
         if ([regex]::Matches($program, [regex]::Escape($asSetup)).Count -ne 1) { throw 'The program names its package more or less than once' }
-        [IO.File]::WriteAllBytes("$box\PixelPerch\pixelperch.exe", $latin.GetBytes($program.Replace($asSetup, 'packageName="PixelPerch.Personal"')))
-        Compress-Archive -Path "$box\PixelPerch" -DestinationPath $zip -Force
+        [IO.File]::WriteAllBytes("$box\PixelPerch+\pixelperch.exe", $latin.GetBytes($program.Replace($asSetup, 'packageName="PixelPerch.Personal"')))
+        Compress-Archive -Path "$box\PixelPerch+" -DestinationPath $zip -Force
         Remove-Item -Recurse -Force $box
         $setup, $zip, $offer
     }
@@ -99,6 +99,6 @@ try {
     Step 'Push' { git push origin HEAD "v$Version" }
     # All files at once: "latest" must never have one without the others.
     $text = Join-Path $dist 'notes.md'
-    [IO.File]::WriteAllText($text, $(if ($Notes) { $Notes } else { "PixelPerch $Version" }))
-    Step 'Release' { & $Gh release create "v$Version" @files --title "PixelPerch $Version" --notes-file $text --latest }
+    [IO.File]::WriteAllText($text, $(if ($Notes) { $Notes } else { "PixelPerch+ $Version" }))
+    Step 'Release' { & $Gh release create "v$Version" @files --title "PixelPerch+ $Version" --notes-file $text --latest }
 } finally { Pop-Location }

@@ -166,7 +166,7 @@ pub fn folder() -> PathBuf {
     windows.unwrap_or_else(own_folder)
 }
 
-/// PixelPerch's own folder for them, for when Windows' can't be written:
+/// PixelPerch+'s own folder for them, for when Windows' can't be written:
 /// Controlled folder access keeps unknown apps out of Pictures, or the
 /// folder is in a OneDrive that isn't there (#312).
 fn own_folder() -> PathBuf {

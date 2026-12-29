@@ -251,7 +251,7 @@ pub fn popup_content(k: &PopupKind) -> PopupContent {
         }
         PopupKind::Rate => {
             let ask = if crate::store::STORE { tr("Click here to rate it in the Microsoft Store") } else { tr("Click here to give it a star on GitHub") };
-            ('\u{E734}', tr("Do you like PixelPerch?").into(), ask.into(), None)
+            ('\u{E734}', tr("Do you like PixelPerch+?").into(), ask.into(), None)
         }
         PopupKind::Note { glyph, title, detail } => (*glyph, title.clone(), detail.clone(), None),
     };

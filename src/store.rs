@@ -1,4 +1,4 @@
-//! What is different in the copy from the Microsoft Store (`--features store`,
+﻿//! What is different in the copy from the Microsoft Store (`--features store`,
 //! made by scripts/store.ps1). Windows installs, updates and removes that one,
 //! so it has no setup and no updater; and its folder is read-only, so its files
 //! are elsewhere.
@@ -68,3 +68,4 @@ mod tests {
         assert!(m.contains(&format!("TaskId=\"{TASK}\"")));
     }
 }
+

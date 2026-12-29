@@ -463,7 +463,7 @@ mod tests {
         }
     }
 
-    /// The examples PixelPerch itself shows in these languages.
+    /// The examples PixelPerch+ itself shows in these languages.
     #[test]
     fn our_own_examples_are_understood() {
         for (text, what) in [("周五交房租", "交房租"), ("週五交房租", "交房租"), ("金曜日に家賃を払う", "家賃を払う"), ("금요일 월세 내기", "월세 내기")] {

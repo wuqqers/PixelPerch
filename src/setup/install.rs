@@ -1,4 +1,4 @@
-//! Putting the app in its folder, taking its place in an update, and
+﻿//! Putting the app in its folder, taking its place in an update, and
 //! removing it. Only for this account: nothing here needs an administrator.
 
 use crate::i18n::{tr, trf};
@@ -64,7 +64,7 @@ pub fn folder_in(picked: &Path) -> PathBuf {
 /// Ends the running app, wherever it was started from.
 fn quit_running() -> Result<(), String> {
     let Ok(app) = (unsafe { FindWindowW(CLASS_NAME, None) }) else { return Ok(()) };
-    end(app).map_err(|e| trf("PixelPerch is still running and couldn't be closed: {}", &[&e]))
+    end(app).map_err(|e| trf("PixelPerch+ is still running and couldn't be closed: {}", &[&e]))
 }
 
 fn end(app: HWND) -> windows::core::Result<()> {
@@ -319,13 +319,13 @@ pub fn start_setup(exe: &Path, what: &str, dir: &Path) -> Result<(), String> {
 /// Takes everything back; settings and history only if `data`.
 pub fn uninstall(dir: &Path, data: bool) -> Result<(), String> {
     if !dir.join(EXE).is_file() {
-        return Err(tr("PixelPerch isn't in that folder any more").into());
+        return Err(tr("PixelPerch+ isn't in that folder any more").into());
     }
     quit_running()?;
     // All or nothing: its watchdog, or a scanner, can still hold it.
     if let Err(e) = patiently(|| free(&dir.join(EXE))) {
         let _ = start(dir);
-        return Err(trf("PixelPerch is still in use: {}", &[&e]));
+        return Err(trf("PixelPerch+ is still in use: {}", &[&e]));
     }
     identity::unregister();
     if let Err(e) = crate::autostart::remove() {
@@ -484,3 +484,5 @@ mod tests {
         assert!(!d.exists());
     }
 }
+
+

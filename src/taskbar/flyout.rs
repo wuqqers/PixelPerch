@@ -296,7 +296,7 @@ fn window(r: RectI) -> Result<HWND> {
     let ex = WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOREDIRECTIONBITMAP;
     let on = BOOL(1);
     unsafe {
-        let hwnd = CreateWindowExW(ex, CLASS, w!("PixelPerch flyout"), WS_POPUP, r.left, r.top, r.width(), r.height(), None, None, Some(GetModuleHandleW(None)?.into()), None)?;
+        let hwnd = CreateWindowExW(ex, CLASS, w!("PixelPerch+ flyout"), WS_POPUP, r.left, r.top, r.width(), r.height(), None, None, Some(GetModuleHandleW(None)?.into()), None)?;
         let _ = DwmSetWindowAttribute(hwnd, DWMWA_USE_HOSTBACKDROPBRUSH, (&on as *const BOOL).cast(), size_of::<BOOL>() as u32);
         Ok(hwnd)
     }

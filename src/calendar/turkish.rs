@@ -1,5 +1,5 @@
 //! Times in Turkish ("yarın saat 3'te toplantı"), put into the English words
-//! `words.rs` reads. Only while PixelPerch speaks Turkish: "on", "at" and
+//! `words.rs` reads. Only while PixelPerch+ speaks Turkish: "on", "at" and
 //! "15.30" mean other things in other languages.
 
 use super::dates::Day;

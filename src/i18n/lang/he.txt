@@ -1,10 +1,10 @@
-# PixelPerch translations: עברית (Hebrew) (he)
+# PixelPerch+ translations: עברית (Hebrew) (he)
 #
 # One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
 # Keep every {} : a number or a name goes there. You may move it within the sentence,
 # or write {0}, {1}... to put the values in another order.
 # Lines starting with # are comments. Text with no line here shows in English.
-# Don't translate PixelPerch, Windows, or names of other products.
+# Don't translate PixelPerch+, Windows, or names of other products.
 # Terms follow Windows 11 in Hebrew. The island is "האי", the dock is "תחנת העגינה".
 +{} background	+{} ברקע
 +{} more	+{} נוספים
@@ -143,7 +143,7 @@ Disconnect	התנתק
 Disconnected	מנותק
 Disk Management	ניהול דיסקים
 Display	תצוגה
-Do you like PixelPerch?	אוהבים את PixelPerch?
+Do you like PixelPerch+?	אוהבים את PixelPerch+?
 Down and up beside the icon, every second	הורדה והעלאה ליד הסמל, בכל שנייה
 Drag all	גרור הכול
 Drag over an area, or click a window  ·  Enter takes everything  ·  Esc	גרור על אזור או לחץ על חלון  ·  Enter מצלם הכול  ·  Esc
@@ -363,7 +363,7 @@ Not converted: {}	לא הומר: {}
 Not converted: {} and {} more	לא הומרו: {} ועוד {}
 Not read yet	עדיין לא נקרא
 Not set up	לא הוגדר
-Not saved. PixelPerch can't write to its folder: {}	לא נשמר. PixelPerch לא יכול לכתוב לתיקייה שלו: {}
+Not saved. PixelPerch+ can't write to its folder: {}	לא נשמר. PixelPerch+ לא יכול לכתוב לתיקייה שלו: {}
 Not saved. There is a mistake in config.toml.	לא נשמר. יש שגיאה ב-config.toml.
 Not supported on this Windows build	לא נתמך בגרסת Windows זו
 Not there now	לא נמצא כרגע
@@ -399,7 +399,7 @@ On the island, 10 minutes before each one starts	באי, 10 דקות לפני ת
 On the left, under “Settings for my calendars”, pick a calendar.	בצד שמאל, תחת "Settings for my calendars", בחר לוח שנה.
 One moment	רגע אחד
 Only icons on the buttons	סמלים בלבד על הלחצנים
-Only read: PixelPerch never changes your calendar.	קריאה בלבד: PixelPerch לעולם לא משנה את לוח השנה שלך.
+Only read: PixelPerch+ never changes your calendar.	קריאה בלבד: PixelPerch+ לעולם לא משנה את לוח השנה שלך.
 Only that screen's	רק של אותו מסך
 Opacity	אטימות
 Open	פתח
@@ -407,7 +407,7 @@ Open Google Calendar's settings with the button below.	פתח את ההגדרו�
 Open island	פתח אי
 Open island key	מקש לפתיחת האי
 Open Outlook's shared calendar settings with the button below.	פתח את הגדרות לוחות השנה המשותפים של Outlook באמצעות הלחצן שלמטה.
-Open PixelPerch when you sign in	פתח את PixelPerch בעת הכניסה
+Open PixelPerch+ when you sign in	פתח את PixelPerch+ בעת הכניסה
 Open Todoist's integration settings with the button below.	פתח את הגדרות השילוב של Todoist באמצעות הלחצן שלמטה.
 Open after hovering	פתיחה אחרי ריחוף
 Open config file	פתח את קובץ התצורה
@@ -435,16 +435,16 @@ Pick an area or a window, from any app	בחר אזור או חלון, מכל י�
 Pin to taskbar	הצמד לשורת המשימות
 Pinned	מוצמד
 Pinned items are always kept	פריטים מוצמדים נשמרים תמיד
-PixelPerch Settings	הגדרות PixelPerch
-PixelPerch Setup	התקנת PixelPerch
-PixelPerch is removed	PixelPerch הוסר
-PixelPerch is running	PixelPerch פועל
-PixelPerch is still in use: {}	PixelPerch עדיין בשימוש: {}
-PixelPerch is still running and couldn't be closed: {}	PixelPerch עדיין פועל ולא ניתן היה לסגור אותו: {}
-PixelPerch isn't in that folder any more	PixelPerch כבר לא נמצא בתיקייה זו
-PixelPerch needs Windows 11, or Windows 10 version 2004 or later.	PixelPerch דורש Windows 11, או Windows 10 גרסה 2004 ואילך.
-PixelPerch's controls on the island, or Windows' quick settings	הפקדים של PixelPerch באי, או ההגדרות המהירות של Windows
-PixelPerch's own dock	תחנת העגינה של PixelPerch
+PixelPerch+ Settings	הגדרות PixelPerch+
+PixelPerch+ Setup	התקנת PixelPerch+
+PixelPerch+ is removed	PixelPerch+ הוסר
+PixelPerch+ is running	PixelPerch+ פועל
+PixelPerch+ is still in use: {}	PixelPerch+ עדיין בשימוש: {}
+PixelPerch+ is still running and couldn't be closed: {}	PixelPerch+ עדיין פועל ולא ניתן היה לסגור אותו: {}
+PixelPerch+ isn't in that folder any more	PixelPerch+ כבר לא נמצא בתיקייה זו
+PixelPerch+ needs Windows 11, or Windows 10 version 2004 or later.	PixelPerch+ דורש Windows 11, או Windows 10 גרסה 2004 ואילך.
+PixelPerch+'s controls on the island, or Windows' quick settings	הפקדים של PixelPerch+ באי, או ההגדרות המהירות של Windows
+PixelPerch+'s own dock	תחנת העגינה של PixelPerch+
 Player to follow	נגן למעקב
 Point at the closed island, or click it	הצבע על האי הסגור, או לחץ עליו
 Pop up when Windows' banners are off	הצג גם כשהבאנרים של Windows כבויים
@@ -474,8 +474,8 @@ Recycle Bin	סל המיחזור
 Reminder	תזכורת
 Remote Desktop	שולחן עבודה מרוחק
 Remove	הסר
-Remove PixelPerch	הסר את PixelPerch
-Remove PixelPerch from this PC?	להסיר את PixelPerch ממחשב זה?
+Remove PixelPerch+	הסר את PixelPerch+
+Remove PixelPerch+ from this PC?	להסיר את PixelPerch+ ממחשב זה?
 Removing. Windows may ask for your permission…	מסיר. ייתכן ש-Windows יבקש את הרשאתך…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	השאר את המצביע על האי בראש המסך כדי לפתוח אותו. הוא מופעל עם Windows; את זה ואת כל השאר אפשר לשנות בהגדרות שלו.
 Restart	הפעל מחדש
@@ -506,16 +506,16 @@ Good afternoon, {}	צהריים טובים, {}
 Good evening, {}	ערב טוב, {}
 Good morning, {}	בוקר טוב, {}
 Hibernate	מצב תרדמה
-It opens PixelPerch's Start, and Win+S its Search, where chosen above	הוא פותח את התחל של PixelPerch, ו-Win+S את החיפוש שלו, היכן שנבחר למעלה
+It opens PixelPerch+'s Start, and Win+S its Search, where chosen above	הוא פותח את התחל של PixelPerch+, ו-Win+S את החיפוש שלו, היכן שנבחר למעלה
 Local account	חשבון מקומי
 Lock	נעל
 Microsoft account	חשבון Microsoft
 Move to front	העבר להתחלה
 My Microsoft account	חשבון Microsoft שלי
 Pin to Start	הצמד להתחל
-PixelPerch's own has live windows gliding past, the chosen one large	אצל PixelPerch החלונות החיים גולשים על המסך, והנבחר מוצג בגדול
-PixelPerch's own has your pins, all apps, your account and power	של PixelPerch כולל את המוצמדים, כל היישומים, החשבון שלך והכיבוי
-PixelPerch's own keeps its history apart from the island's	של PixelPerch שומר היסטוריה נפרדת מזו של האי
+PixelPerch+'s own has live windows gliding past, the chosen one large	אצל PixelPerch+ החלונות החיים גולשים על המסך, והנבחר מוצג בגדול
+PixelPerch+'s own has your pins, all apps, your account and power	של PixelPerch+ כולל את המוצמדים, כל היישומים, החשבון שלך והכיבוי
+PixelPerch+'s own keeps its history apart from the island's	של PixelPerch+ שומר היסטוריה נפרדת מזו של האי
 Right-click an app to pin it here	לחץ לחיצה ימנית על יישום כדי להצמיד אותו לכאן
 Run as administrator	הפעל כמנהל
 Search opens	חיפוש פותח
@@ -578,7 +578,7 @@ Sticky keys aren't available	מקשים דביקים אינם זמינים
 Stopped; the rest wasn't converted	נעצר; השאר לא הומר
 Storage	אחסון
 Sunset	שקיעה
-Support PixelPerch	תמוך ב-PixelPerch
+Support PixelPerch+	תמוך ב-PixelPerch+
 Synced lyrics	מילים מסונכרנות
 System properties	מאפייני מערכת
 Tabs	כרטיסיות
@@ -637,7 +637,7 @@ This file can't be made into that format	לא ניתן להמיר את הקוב�
 This file can't be read: {}	לא ניתן לקרוא את הקובץ: {}
 This file couldn't be converted	לא ניתן היה להמיר את הקובץ
 This file isn't whole ({} names)	הקובץ אינו שלם ({} שמות)
-This is PixelPerch {}	זוהי גרסה {} של PixelPerch
+This is PixelPerch+ {}	זוהי גרסה {} של PixelPerch+
 This is the newest	זו הגרסה העדכנית ביותר
 This needs Microsoft Office or LibreOffice	לשם כך נדרש Microsoft Office או LibreOffice
 Thunderstorm	סופת רעמים
@@ -658,7 +658,7 @@ Tray icons	סמלים במגש המערכת
 Icons by the clock	סמלים ליד השעון
 Ticked ones stay on the dock, the others go under ^	המסומנים נשארים בתחנת העגינה, השאר עוברים אל מתחת ל-^
 No app has an icon there now.	לאף יישום אין שם סמל כרגע.
-Turn on PixelPerch's taskbar to choose them here.	הפעל את שורת המשימות של PixelPerch כדי לבחור אותם כאן.
+Turn on PixelPerch+'s taskbar to choose them here.	הפעל את שורת המשימות של PixelPerch+ כדי לבחור אותם כאן.
 Troubleshoot	פתרון בעיות
 Try again	נסה שוב
 Try another word, or another tab	נסה מילה אחרת, או כרטיסייה אחרת
@@ -682,7 +682,7 @@ Update ready	העדכון מוכן
 Updated	עודכן
 Updates	עדכונים
 Updates come from the Microsoft Store	העדכונים מגיעים מ-Microsoft Store
-Use PixelPerch's taskbar	השתמש בשורת המשימות של PixelPerch
+Use PixelPerch+'s taskbar	השתמש בשורת המשימות של PixelPerch+
 VPN	VPN
 Version {}	גרסה {}
 Violet	סגול
@@ -704,7 +704,7 @@ Whatever you start shows up here	כל מה שתפעיל יופיע כאן
 When a network connects or disconnects	כשרשת מתחברת או מתנתקת
 When nothing is playing	כששום דבר לא מתנגן
 When several apps have music, the island shows this one	כשכמה יישומים מנגנים מוזיקה, האי מציג את זה
-Where PixelPerch goes	לאן PixelPerch יותקן
+Where PixelPerch+ goes	לאן PixelPerch+ יותקן
 Where things are kept, and the version	איפה הדברים נשמרים, והגרסה
 Which assistants the AI tab shows	אילו עוזרים מוצגים בכרטיסיית הבינה המלאכותית
 Which monitor shows the island	באיזה צג האי מוצג
@@ -720,7 +720,7 @@ Windows Security	אבטחת Windows
 Windows Update	Windows Update
 Windows accent colour	צבע ההדגשה של Windows
 Windows asks for your permission once	Windows מבקש את הרשאתך פעם אחת
-Windows asks once; PixelPerch then restarts	Windows שואל פעם אחת; לאחר מכן PixelPerch מופעל מחדש
+Windows asks once; PixelPerch+ then restarts	Windows שואל פעם אחת; לאחר מכן PixelPerch+ מופעל מחדש
 Windows behind don't show through; music colours still do	חלונות מאחור לא נראים דרכו; צבעי המוזיקה עדיין כן
 Windows blue	כחול של Windows
 Windows can't read that picture	Windows לא יכול לקרוא את התמונה
@@ -820,7 +820,7 @@ Restore and restart	שחזור והפעלה מחדש
 Saved. Anyone who has the file can read the notes in it.	נשמר. כל מי שהקובץ אצלו יכול לקרוא את הפתקים שבו.
 This replaces your settings, notes, tasks and reminders.	הפעולה מחליפה את ההגדרות, הפתקים, המשימות והתזכורות שלך.
 The backup couldn't be saved.	לא ניתן היה לשמור את הגיבוי.
-This is no PixelPerch backup, or it is damaged.	זה אינו גיבוי של PixelPerch, או שהוא פגום.
+This is no PixelPerch+ backup, or it is damaged.	זה אינו גיבוי של PixelPerch+, או שהוא פגום.
 The backup couldn't be restored. Nothing was changed.	לא ניתן היה לשחזר את הגיבוי. דבר לא השתנה.
 What's new	מה חדש
 Everything that changed in each version	כל מה שהשתנה בכל גרסה
@@ -959,7 +959,7 @@ cups	cups
 {} ml left today	{} ml left today
 {}% of daily goal - {} ml left	{}% of daily goal - {} ml left
 Start position	Start position
-Where PixelPerch Start opens on the screen	Where PixelPerch Start opens on the screen
+Where PixelPerch+ Start opens on the screen	Where PixelPerch+ Start opens on the screen
 Near Start button	Near Start button
 Center of screen	Center of screen
 {} - {}	{} - {}

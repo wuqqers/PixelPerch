@@ -5,7 +5,7 @@ contact_links:
     about: How do I...? Questions and help from the community.
   - name: Talk to us on Discord
     url: https://discord.gg/wv94T8DtTW
-    about: Quick questions, ideas, and help with PixelPerch and new projects.
+    about: Quick questions, ideas, and help with PixelPerch+ and new projects.
   - name: Report a security problem
     url: https://github.com/Rover1218/PixelPerch/security/advisories/new
     about: Please report security problems privately, not as an issue.

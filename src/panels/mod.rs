@@ -193,7 +193,7 @@ pub trait Panel {
     }
     fn on_press_move(&mut self, _x: f32, _y: f32) {}
     /// A right click at a point of the island: what the menu for text has to
-    /// know. `None`: not on text, so PixelPerch's own menu shows.
+    /// know. `None`: not on text, so PixelPerch+'s own menu shows.
     fn on_right_click(&mut self, _x: f32, _y: f32, _ctx: &mut Ctx) -> Option<crate::ui::textbox::Clicked> {
         None
     }

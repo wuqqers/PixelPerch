@@ -142,7 +142,7 @@ pub fn height(list: &[TrayApp], w: f32) -> f32 {
 pub fn draw(p: &mut Painter, ptr: &Pointer, r: RectF, list: &[TrayApp], cfg: &TaskbarCfg, hits: &mut Vec<(RectF, TrayHit)>) {
     let top = r.y + TOP;
     if list.is_empty() {
-        let words = if cfg.enabled { tr("No app has an icon there now.") } else { tr("Turn on PixelPerch's taskbar to choose them here.") };
+        let words = if cfg.enabled { tr("No app has an icon there now.") } else { tr("Turn on PixelPerch+'s taskbar to choose them here.") };
         return note(p, r, top, words);
     }
     for (i, a) in list.iter().enumerate() {

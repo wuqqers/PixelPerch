@@ -1,9 +1,9 @@
-# Makes the package for the Microsoft Store: dist\PixelPerch-Store-<version>.msix.
+﻿# Makes the package for the Microsoft Store: dist\PixelPerch-Store-<version>.msix.
 # The Store signs it, so it isn't signed here and can't be opened as it is.
 #
 #   powershell -ExecutionPolicy Bypass -File scripts\store.ps1
 #
-# To try it on this PC (Windows' developer mode must be on; quit PixelPerch first):
+# To try it on this PC (Windows' developer mode must be on; quit PixelPerch+ first):
 #   Add-AppxPackage -Register dist\store\AppxManifest.xml
 #   Get-AppxPackage Rover1218.PixelPerch | Remove-AppxPackage
 $ErrorActionPreference = 'Stop'
@@ -56,3 +56,4 @@ try {
     Step 'Package' { & "$tools\makeappx.exe" pack /d $layout /p $out /o | Out-Null }
     Write-Host "Ready: $out"
 } finally { Pop-Location }
+

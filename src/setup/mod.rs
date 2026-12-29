@@ -1,4 +1,4 @@
-//! Setting PixelPerch up on a PC. There is one program: released as
+//! Setting PixelPerch+ up on a PC. There is one program: released as
 //! PixelPerch-Setup.exe it opens a window that puts a copy of itself where
 //! the user wants it; that copy is the app, and can update and remove itself.
 

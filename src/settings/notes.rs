@@ -132,7 +132,7 @@ pub fn plain(s: &str) -> String {
 mod tests {
     use super::*;
 
-    const SAMPLE: &str = "# Changelog\n\nIntro words.\n\n# 1.4.1 (2026-12-29)\n\nSoon.\n\n# 1.4.0 (2026-12-22)\n\n**PixelPerch 1.4.0 is the most stable version so far.**\n\n## Which file do I need?\n| Your PC | Setup |\n|---|---|\n- **Not sure?** Take `PixelPerch-Setup.exe`.\n\n## New\n**Island**\n- **Clock size**: up to 150%. Thanks @Omer-Gever (#239)\n  - Inside a point\n- See [the wiki](https://example.com/wiki) for more\n\nFixes for the dock:\n- One fix\n\n# 1.0.0 (2026-12-07)\n\nThe first release.\n";
+    const SAMPLE: &str = "# Changelog\n\nIntro words.\n\n# 1.4.1 (2026-12-29)\n\nSoon.\n\n# 1.4.0 (2026-12-22)\n\n**PixelPerch+ 1.4.0 is the most stable version so far.**\n\n## Which file do I need?\n| Your PC | Setup |\n|---|---|\n- **Not sure?** Take `PixelPerch-Setup.exe`.\n\n## New\n**Island**\n- **Clock size**: up to 150%. Thanks @Omer-Gever (#239)\n  - Inside a point\n- See [the wiki](https://example.com/wiki) for more\n\nFixes for the dock:\n- One fix\n\n# 1.0.0 (2026-12-07)\n\nThe first release.\n";
 
     #[test]
     fn versions_come_with_their_dates_newest_first() {
@@ -148,7 +148,7 @@ mod tests {
         assert_eq!(
             r.blocks,
             [
-                Block::Group("PixelPerch 1.4.0 is the most stable version so far.".into()),
+                Block::Group("PixelPerch+ 1.4.0 is the most stable version so far.".into()),
                 Block::Heading("New".into()),
                 Block::Group("Island".into()),
                 Block::Point("Clock size: up to 150%. Thanks @Omer-Gever (#239)".into(), 0),

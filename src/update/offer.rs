@@ -1,4 +1,4 @@
-//! What a release says about its setup file, and whether to believe it: only
+﻿//! What a release says about its setup file, and whether to believe it: only
 //! with a signature of the project's own key (scripts/sign-update.ps1).
 
 use serde::Deserialize;
@@ -143,3 +143,4 @@ mod tests {
         assert_eq!(look("[]", [0, 0, 0]), Found::Refused);
     }
 }
+

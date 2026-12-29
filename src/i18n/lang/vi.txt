@@ -1,10 +1,10 @@
-# PixelPerch translations: Tiếng Việt (Vietnamese) (vi)
+# PixelPerch+ translations: Tiếng Việt (Vietnamese) (vi)
 #
 # One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
 # Keep every {} : a number or a name goes there. You may move it within the sentence,
 # or write {0}, {1}... to put the values in another order.
 # Lines starting with # are comments. Text with no line here shows in English.
-# Don't translate PixelPerch, Windows, or names of other products.
+# Don't translate PixelPerch+, Windows, or names of other products.
 +{} background	+{} chạy nền
 +{} more	+{} nữa
 0 min	0 phút
@@ -53,7 +53,7 @@ Ctrl+Shift+Space	Ctrl+Shift+Space
 Cut	Cắt
 Device Manager	Trình quản lý thiết bị
 Disk Management	Quản lý ổ đĩa
-Do you like PixelPerch?	Bạn có thích PixelPerch không?
+Do you like PixelPerch+?	Bạn có thích PixelPerch+ không?
 Empty Recycle Bin	Dọn sạch Thùng rác
 Environment variables	Biến môi trường
 Group Policy	Chính sách nhóm
@@ -330,7 +330,7 @@ Not converted: {}	Chưa chuyển đổi: {}
 Not converted: {} and {} more	Chưa chuyển đổi: {} và {} tệp khác
 Not read yet	Chưa đọc
 Not set up	Chưa thiết lập
-Not saved. PixelPerch can't write to its folder: {}	Chưa lưu. PixelPerch không thể ghi vào thư mục của nó: {}
+Not saved. PixelPerch+ can't write to its folder: {}	Chưa lưu. PixelPerch+ không thể ghi vào thư mục của nó: {}
 Not saved. There is a mistake in config.toml.	Chưa lưu. Có lỗi trong config.toml.
 Not supported on this Windows build	Không được hỗ trợ trên bản dựng Windows này
 Not there now	Hiện không còn ở đó
@@ -363,13 +363,13 @@ On the left, under “Settings for my calendars”, pick a calendar.	Ở bên tr
 One moment	Chờ một chút
 Only icons on the buttons	Chỉ biểu tượng trên các nút
 Only open apps	Chỉ ứng dụng đang mở
-Only read: PixelPerch never changes your calendar.	Chỉ đọc: PixelPerch không bao giờ thay đổi lịch của bạn.
+Only read: PixelPerch+ never changes your calendar.	Chỉ đọc: PixelPerch+ không bao giờ thay đổi lịch của bạn.
 Only that screen's	Chỉ của màn hình đó
 Opacity	Độ mờ đục
 Open	Mở
 Open Google Calendar's settings with the button below.	Mở cài đặt Google Calendar bằng nút bên dưới.
 Open Outlook's shared calendar settings with the button below.	Mở cài đặt lịch chia sẻ của Outlook bằng nút bên dưới.
-Open PixelPerch when you sign in	Mở PixelPerch khi bạn đăng nhập
+Open PixelPerch+ when you sign in	Mở PixelPerch+ khi bạn đăng nhập
 Open Todoist's integration settings with the button below.	Mở cài đặt tích hợp của Todoist bằng nút bên dưới.
 Open after hovering	Mở sau khi di chuột
 Open config file	Mở tệp cấu hình
@@ -393,16 +393,16 @@ Photos	Ảnh
 Pick an area or a window, from any app	Chọn một vùng hoặc cửa sổ, từ bất kỳ ứng dụng nào
 Pin to taskbar	Ghim vào thanh tác vụ
 Pinned items are always kept	Các mục đã ghim luôn được giữ lại
-PixelPerch Settings	Cài đặt PixelPerch
-PixelPerch Setup	Trình cài đặt PixelPerch
-PixelPerch is removed	PixelPerch đã được gỡ
-PixelPerch is running	PixelPerch đang chạy
-PixelPerch is still in use: {}	PixelPerch vẫn đang được sử dụng: {}
-PixelPerch is still running and couldn't be closed: {}	PixelPerch vẫn đang chạy và không thể đóng: {}
-PixelPerch isn't in that folder any more	PixelPerch không còn ở trong thư mục đó nữa
-PixelPerch needs Windows 11, or Windows 10 version 2004 or later.	PixelPerch cần Windows 11, hoặc Windows 10 phiên bản 2004 trở lên.
-PixelPerch's controls on the island, or Windows' quick settings	Các điều khiển của PixelPerch trên island, hoặc cài đặt nhanh của Windows
-PixelPerch's own dock	Dock riêng của PixelPerch
+PixelPerch+ Settings	Cài đặt PixelPerch+
+PixelPerch+ Setup	Trình cài đặt PixelPerch+
+PixelPerch+ is removed	PixelPerch+ đã được gỡ
+PixelPerch+ is running	PixelPerch+ đang chạy
+PixelPerch+ is still in use: {}	PixelPerch+ vẫn đang được sử dụng: {}
+PixelPerch+ is still running and couldn't be closed: {}	PixelPerch+ vẫn đang chạy và không thể đóng: {}
+PixelPerch+ isn't in that folder any more	PixelPerch+ không còn ở trong thư mục đó nữa
+PixelPerch+ needs Windows 11, or Windows 10 version 2004 or later.	PixelPerch+ cần Windows 11, hoặc Windows 10 phiên bản 2004 trở lên.
+PixelPerch+'s controls on the island, or Windows' quick settings	Các điều khiển của PixelPerch+ trên island, hoặc cài đặt nhanh của Windows
+PixelPerch+'s own dock	Dock riêng của PixelPerch+
 Popup time	Thời gian hiện popup
 Popups	Popup
 Power and battery	Nguồn & pin
@@ -423,8 +423,8 @@ Recovery	Khôi phục
 Reminder	Lời nhắc
 Remote Desktop	Máy tính từ xa
 Remove	Gỡ
-Remove PixelPerch	Gỡ PixelPerch
-Remove PixelPerch from this PC?	Gỡ PixelPerch khỏi máy này?
+Remove PixelPerch+	Gỡ PixelPerch+
+Remove PixelPerch+ from this PC?	Gỡ PixelPerch+ khỏi máy này?
 Removing. Windows may ask for your permission…	Đang gỡ. Windows có thể xin phép bạn…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Đặt con trỏ lên island ở đầu màn hình để mở nó. Nó chạy cùng Windows; điều đó và mọi thứ khác đều nằm trong Cài đặt của nó.
 Restart	Khởi động lại
@@ -543,7 +543,7 @@ This file can't be made into that format	Không thể chuyển tệp này sang �
 This file can't be read: {}	Không đọc được tệp này: {}
 This file couldn't be converted	Không thể chuyển đổi tệp này
 This file isn't whole ({} names)	Tệp này không đầy đủ ({} tên)
-This is PixelPerch {}	Đây là PixelPerch {}
+This is PixelPerch+ {}	Đây là PixelPerch+ {}
 This is the newest	Bạn đang dùng phiên bản mới nhất
 This needs Microsoft Office or LibreOffice	Cần có Microsoft Office hoặc LibreOffice
 Thunderstorm	Dông
@@ -581,7 +581,7 @@ Update ready	Bản cập nhật đã sẵn sàng
 Updated	Đã cập nhật
 Updates	Cập nhật
 Updates come from the Microsoft Store	Bản cập nhật đến từ Microsoft Store
-Use PixelPerch's taskbar	Dùng thanh tác vụ của PixelPerch
+Use PixelPerch+'s taskbar	Dùng thanh tác vụ của PixelPerch+
 VPN	VPN
 Version {}	Phiên bản {}
 Violet	Tím
@@ -598,7 +598,7 @@ What the closed island shows	Những gì island hiển thị khi đóng
 What you copy, kept for later	Những gì bạn sao chép, được lưu để dùng sau
 Whatever you start shows up here	Bất cứ thứ gì bạn khởi chạy sẽ hiện ở đây
 When nothing is playing	Khi không phát gì
-Where PixelPerch goes	Nơi PixelPerch xuất hiện
+Where PixelPerch+ goes	Nơi PixelPerch+ xuất hiện
 Where things are kept, and the version	Nơi lưu dữ liệu và phiên bản
 Which monitor shows the island	Màn hình nào hiển thị island
 Which tabs the open island has, and their keys	Các tab của island khi mở và phím tắt của chúng
@@ -611,7 +611,7 @@ Windows Security	Bảo mật Windows
 Windows Update	Windows Update
 Windows accent colour	Màu nhấn của Windows
 Windows asks for your permission once	Windows chỉ xin phép bạn một lần
-Windows asks once; PixelPerch then restarts	Windows hỏi một lần; sau đó PixelPerch khởi động lại
+Windows asks once; PixelPerch+ then restarts	Windows hỏi một lần; sau đó PixelPerch+ khởi động lại
 Windows behind don't show through; music colours still do	Ẩn các cửa sổ phía sau nhưng vẫn giữ màu theo nhạc
 Windows can't read that picture	Windows không đọc được ảnh đó
 Windows couldn't join {}	Windows không thể kết nối với {}
@@ -755,16 +755,16 @@ Good afternoon, {}	Chào buổi chiều, {}
 Good evening, {}	Chào buổi tối, {}
 Good morning, {}	Chào buổi sáng, {}
 Hibernate	Ngủ đông
-It opens PixelPerch's Start, and Win+S its Search, where chosen above	Phím này mở Start của PixelPerch, còn Win+S mở tìm kiếm của nó, nếu đã chọn ở trên
+It opens PixelPerch+'s Start, and Win+S its Search, where chosen above	Phím này mở Start của PixelPerch+, còn Win+S mở tìm kiếm của nó, nếu đã chọn ở trên
 Local account	Tài khoản cục bộ
 Lock	Khóa
 Microsoft account	Tài khoản Microsoft
 Move to front	Chuyển lên đầu
 My Microsoft account	Tài khoản Microsoft của tôi
 Pin to Start	Ghim vào Start
-PixelPerch's own has live windows gliding past, the chosen one large	Của PixelPerch có các cửa sổ trực tiếp lướt qua, cửa sổ được chọn hiện lớn
-PixelPerch's own has your pins, all apps, your account and power	Của PixelPerch có các mục đã ghim, mọi ứng dụng, tài khoản của bạn và nút nguồn
-PixelPerch's own keeps its history apart from the island's	Của PixelPerch giữ lịch sử riêng, tách khỏi island
+PixelPerch+'s own has live windows gliding past, the chosen one large	Của PixelPerch+ có các cửa sổ trực tiếp lướt qua, cửa sổ được chọn hiện lớn
+PixelPerch+'s own has your pins, all apps, your account and power	Của PixelPerch+ có các mục đã ghim, mọi ứng dụng, tài khoản của bạn và nút nguồn
+PixelPerch+'s own keeps its history apart from the island's	Của PixelPerch+ giữ lịch sử riêng, tách khỏi island
 Right-click an app to pin it here	Nhấp chuột phải vào một ứng dụng để ghim vào đây
 Run as administrator	Chạy với tư cách quản trị viên
 Search opens	Tìm kiếm mở
@@ -780,7 +780,7 @@ View account	Xem tài khoản
 View my benefits	Xem quyền lợi của tôi
 What you open here is kept for next time	Những gì bạn mở ở đây được giữ lại cho lần sau
 With the Windows key too	Cả bằng phím Windows
-Support PixelPerch	Ủng hộ PixelPerch
+Support PixelPerch+	Ủng hộ PixelPerch+
 Start on the dock	Start trên dock
 Off: it opens a new window, as on Windows' taskbar	Tắt: mở một cửa sổ mới, như trên thanh tác vụ của Windows
 Off: the Windows key still opens Start	Tắt: phím Windows vẫn mở Start
@@ -797,7 +797,7 @@ Tray icons	Biểu tượng khay hệ thống
 Icons by the clock	Biểu tượng cạnh đồng hồ
 Ticked ones stay on the dock, the others go under ^	Mục được chọn ở lại trên dock, các mục khác nằm dưới ^
 No app has an icon there now.	Hiện không có ứng dụng nào có biểu tượng ở đó.
-Turn on PixelPerch's taskbar to choose them here.	Bật thanh tác vụ của PixelPerch để chọn chúng tại đây.
+Turn on PixelPerch+'s taskbar to choose them here.	Bật thanh tác vụ của PixelPerch+ để chọn chúng tại đây.
 Hidden	Ẩn
 Centred	Căn giữa
 From the top	Từ trên xuống
@@ -819,7 +819,7 @@ Restore and restart	Khôi phục và khởi động lại
 Saved. Anyone who has the file can read the notes in it.	Đã lưu. Ai có tệp này cũng đọc được ghi chú bên trong.
 This replaces your settings, notes, tasks and reminders.	Thao tác này thay thế cài đặt, ghi chú, tác vụ và lời nhắc của bạn.
 The backup couldn't be saved.	Không thể lưu bản sao lưu.
-This is no PixelPerch backup, or it is damaged.	Đây không phải bản sao lưu của PixelPerch, hoặc tệp đã hỏng.
+This is no PixelPerch+ backup, or it is damaged.	Đây không phải bản sao lưu của PixelPerch+, hoặc tệp đã hỏng.
 The backup couldn't be restored. Nothing was changed.	Không thể khôi phục bản sao lưu. Chưa có gì thay đổi.
 What's new	Có gì mới
 Everything that changed in each version	Mọi thay đổi trong từng phiên bản
@@ -958,7 +958,7 @@ cups	cups
 {} ml left today	{} ml left today
 {}% of daily goal - {} ml left	{}% of daily goal - {} ml left
 Start position	Start position
-Where PixelPerch Start opens on the screen	Where PixelPerch Start opens on the screen
+Where PixelPerch+ Start opens on the screen	Where PixelPerch+ Start opens on the screen
 Near Start button	Near Start button
 Center of screen	Center of screen
 {} - {}	{} - {}

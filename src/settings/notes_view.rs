@@ -94,7 +94,7 @@ fn lay_out(p: &Painter, r: &Release, w: f32) -> (Vec<Piece>, f32) {
         pieces.push(Piece { x: indent, y, lines, color: st.color, bullet: bullet.then_some(st) });
         y += h;
     };
-    add(&format!("PixelPerch {}", r.version), style(20.0, 600, ink()), 0.0, 0.0, false);
+    add(&format!("PixelPerch+ {}", r.version), style(20.0, 600, ink()), 0.0, 0.0, false);
     add(&r.date, style(12.5, 400, faint(0x9E)), 0.0, 2.0, false);
     for b in &r.blocks {
         match b {

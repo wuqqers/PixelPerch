@@ -1,10 +1,10 @@
-# PixelPerch translations: 简体中文 (Chinese, Simplified) (zh-CN)
+# PixelPerch+ translations: 简体中文 (Chinese, Simplified) (zh-CN)
 #
 # One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
 # Keep every {} : a number or a name goes there. You may move it within the sentence,
 # or write {0}, {1}... to put the values in another order.
 # Lines starting with # are comments. Text with no line here shows in English.
-# Don't translate PixelPerch, Windows, or names of other products.
+# Don't translate PixelPerch+, Windows, or names of other products.
 +{} background	+{} 后台
 +{} more	+{} 项
 0 min	0 分钟
@@ -54,7 +54,7 @@ Ctrl+Shift+Space	Ctrl+Shift+Space
 Cut	剪切
 Device Manager	设备管理器
 Disk Management	磁盘管理
-Do you like PixelPerch?	喜欢 PixelPerch 吗？
+Do you like PixelPerch+?	喜欢 PixelPerch+ 吗？
 Empty Recycle Bin	清空回收站
 Environment variables	环境变量
 Group Policy	组策略
@@ -328,7 +328,7 @@ Not converted: {}	未转换：{}
 Not converted: {} and {} more	未转换：{} 及另外 {} 个
 Not read yet	尚未读取
 Not set up	未设置
-Not saved. PixelPerch can't write to its folder: {}	未保存。PixelPerch 无法写入其文件夹：{}
+Not saved. PixelPerch+ can't write to its folder: {}	未保存。PixelPerch+ 无法写入其文件夹：{}
 Not saved. There is a mistake in config.toml.	未保存。config.toml 中有错误。
 Not supported on this Windows build	此 Windows 版本不支持
 Not there now	已不在原处
@@ -361,13 +361,13 @@ On the left, under “Settings for my calendars”, pick a calendar.	在左侧�
 One moment	请稍候
 Only icons on the buttons	按钮上仅显示图标
 Only open apps	仅已打开的应用
-Only read: PixelPerch never changes your calendar.	只读：PixelPerch 绝不会更改你的日历。
+Only read: PixelPerch+ never changes your calendar.	只读：PixelPerch+ 绝不会更改你的日历。
 Only that screen's	仅该屏幕上的
 Opacity	不透明度
 Open	打开
 Open Google Calendar's settings with the button below.	使用下面的按钮打开 Google 日历的设置。
 Open Outlook's shared calendar settings with the button below.	使用下面的按钮打开 Outlook 的共享日历设置。
-Open PixelPerch when you sign in	登录时打开 PixelPerch
+Open PixelPerch+ when you sign in	登录时打开 PixelPerch+
 Open Todoist's integration settings with the button below.	使用下面的按钮打开 Todoist 的集成设置。
 Open after hovering	悬停后打开
 Open config file	打开配置文件
@@ -390,16 +390,16 @@ Photos	照片
 Pick an area or a window, from any app	在任何应用中选择区域或窗口
 Pin to taskbar	固定到任务栏
 Pinned items are always kept	已固定的项目始终保留
-PixelPerch Settings	PixelPerch 设置
-PixelPerch Setup	PixelPerch 安装程序
-PixelPerch is removed	PixelPerch 已卸载
-PixelPerch is running	PixelPerch 正在运行
-PixelPerch is still in use: {}	PixelPerch 仍在使用中：{}
-PixelPerch is still running and couldn't be closed: {}	PixelPerch 仍在运行，无法关闭：{}
-PixelPerch isn't in that folder any more	PixelPerch 已不在该文件夹中
-PixelPerch needs Windows 11, or Windows 10 version 2004 or later.	PixelPerch 需要 Windows 11，或 Windows 10 版本 2004 及更高版本。
-PixelPerch's controls on the island, or Windows' quick settings	灵动岛上的 PixelPerch 控件，或 Windows 快速设置
-PixelPerch's own dock	PixelPerch 自己的程序坞
+PixelPerch+ Settings	PixelPerch+ 设置
+PixelPerch+ Setup	PixelPerch+ 安装程序
+PixelPerch+ is removed	PixelPerch+ 已卸载
+PixelPerch+ is running	PixelPerch+ 正在运行
+PixelPerch+ is still in use: {}	PixelPerch+ 仍在使用中：{}
+PixelPerch+ is still running and couldn't be closed: {}	PixelPerch+ 仍在运行，无法关闭：{}
+PixelPerch+ isn't in that folder any more	PixelPerch+ 已不在该文件夹中
+PixelPerch+ needs Windows 11, or Windows 10 version 2004 or later.	PixelPerch+ 需要 Windows 11，或 Windows 10 版本 2004 及更高版本。
+PixelPerch+'s controls on the island, or Windows' quick settings	灵动岛上的 PixelPerch+ 控件，或 Windows 快速设置
+PixelPerch+'s own dock	PixelPerch+ 自己的程序坞
 Popup time	弹窗时长
 Popups	弹窗
 Power and battery	电源和电池
@@ -420,8 +420,8 @@ Recovery	恢复
 Reminder	提醒
 Remote Desktop	远程桌面
 Remove	卸载
-Remove PixelPerch	卸载 PixelPerch
-Remove PixelPerch from this PC?	要从此电脑卸载 PixelPerch 吗？
+Remove PixelPerch+	卸载 PixelPerch+
+Remove PixelPerch+ from this PC?	要从此电脑卸载 PixelPerch+ 吗？
 Removing. Windows may ask for your permission…	正在卸载。Windows 可能会请求你的许可…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	将指针停在屏幕顶部的灵动岛上即可打开。它会随 Windows 启动；此项及其他所有选项都在其设置中。
 Restart	重启
@@ -450,16 +450,16 @@ Good afternoon, {}	下午好，{}
 Good evening, {}	晚上好，{}
 Good morning, {}	早上好，{}
 Hibernate	休眠
-It opens PixelPerch's Start, and Win+S its Search, where chosen above	在上方选择后，它会打开 PixelPerch 的“开始”，Win+S 打开其搜索
+It opens PixelPerch+'s Start, and Win+S its Search, where chosen above	在上方选择后，它会打开 PixelPerch+ 的“开始”，Win+S 打开其搜索
 Local account	本地帐户
 Lock	锁定
 Microsoft account	Microsoft 帐户
 Move to front	移到最前面
 My Microsoft account	我的 Microsoft 帐户
 Pin to Start	固定到“开始”
-PixelPerch's own has live windows gliding past, the chosen one large	PixelPerch 的窗口以实时画面滑过，选中的窗口放大显示
-PixelPerch's own has your pins, all apps, your account and power	PixelPerch 的“开始”包含已固定的应用、所有应用、你的帐户和电源
-PixelPerch's own keeps its history apart from the island's	PixelPerch 的搜索单独保存历史记录，与灵动岛分开
+PixelPerch+'s own has live windows gliding past, the chosen one large	PixelPerch+ 的窗口以实时画面滑过，选中的窗口放大显示
+PixelPerch+'s own has your pins, all apps, your account and power	PixelPerch+ 的“开始”包含已固定的应用、所有应用、你的帐户和电源
+PixelPerch+'s own keeps its history apart from the island's	PixelPerch+ 的搜索单独保存历史记录，与灵动岛分开
 Right-click an app to pin it here	右键单击应用即可固定到这里
 Run as administrator	以管理员身份运行
 Search opens	“搜索”打开
@@ -570,7 +570,7 @@ This file can't be made into that format	此文件无法转换为该格式
 This file can't be read: {}	无法读取此文件：{}
 This file couldn't be converted	无法转换此文件
 This file isn't whole ({} names)	此文件不完整（{} 个名称）
-This is PixelPerch {}	这是 PixelPerch {}
+This is PixelPerch+ {}	这是 PixelPerch+ {}
 This is the newest	已是最新版本
 This needs Microsoft Office or LibreOffice	需要 Microsoft Office 或 LibreOffice
 Thunderstorm	雷暴
@@ -608,7 +608,7 @@ Update ready	更新已就绪
 Updated	已更新
 Updates	更新
 Updates come from the Microsoft Store	更新来自 Microsoft Store
-Use PixelPerch's taskbar	使用 PixelPerch 的任务栏
+Use PixelPerch+'s taskbar	使用 PixelPerch+ 的任务栏
 VPN	VPN
 Version {}	版本 {}
 Violet	紫罗兰
@@ -624,7 +624,7 @@ What the closed island shows	灵动岛收起时显示的内容
 What you copy, kept for later	保留你复制的内容，供以后使用
 Whatever you start shows up here	你启动的任何程序都会显示在这里
 When nothing is playing	未播放时
-Where PixelPerch goes	PixelPerch 的安装位置
+Where PixelPerch+ goes	PixelPerch+ 的安装位置
 Where things are kept, and the version	数据存放位置和版本
 Which monitor shows the island	在哪个显示器上显示灵动岛
 Which tabs the open island has, and their keys	灵动岛展开后的标签页及其快捷键
@@ -637,7 +637,7 @@ Windows Security	Windows 安全中心
 Windows Update	Windows 更新
 Windows accent colour	Windows 强调色
 Windows asks for your permission once	Windows 会请求一次你的许可
-Windows asks once; PixelPerch then restarts	Windows 会询问一次，随后 PixelPerch 将重启
+Windows asks once; PixelPerch+ then restarts	Windows 会询问一次，随后 PixelPerch+ 将重启
 Windows behind don't show through; music colours still do	后方窗口不会透出；音乐颜色仍会显示
 Windows can't read that picture	Windows 无法读取该图片
 Windows couldn't join {}	Windows 无法连接到 {}
@@ -780,7 +780,7 @@ When several apps have music, the island shows this one	多个应用同时播放
 Which assistants the AI tab shows	AI 标签页显示哪些助手
 Pop up when Windows' banners are off	关闭 Windows 通知横幅后仍弹出提醒
 Turn off an app's banners in Windows to see it only here	在 Windows 中关闭该应用的通知横幅，即可只在灵动岛查看提醒
-Support PixelPerch	支持 PixelPerch
+Support PixelPerch+	支持 PixelPerch+
 Start on the dock	在程序坞上显示“开始”
 Off: it opens a new window, as on Windows' taskbar	关闭：像 Windows 任务栏一样打开新窗口
 Off: the Windows key still opens Start	关闭：仍可用 Windows 键打开“开始”
@@ -797,7 +797,7 @@ Tray icons	托盘图标
 Icons by the clock	时钟旁的图标
 Ticked ones stay on the dock, the others go under ^	勾选的留在程序坞上，其余的放到 ^ 下
 No app has an icon there now.	目前没有应用在那里显示图标。
-Turn on PixelPerch's taskbar to choose them here.	打开 PixelPerch 的任务栏后即可在此选择。
+Turn on PixelPerch+'s taskbar to choose them here.	打开 PixelPerch+ 的任务栏后即可在此选择。
 Hidden	隐藏
 Centred	居中
 From the top	顶部
@@ -819,7 +819,7 @@ Restore and restart	恢复并重启
 Saved. Anyone who has the file can read the notes in it.	已保存。拿到这个文件的人都能看到里面的笔记。
 This replaces your settings, notes, tasks and reminders.	这会替换你的设置、笔记、任务和提醒。
 The backup couldn't be saved.	无法保存备份。
-This is no PixelPerch backup, or it is damaged.	这不是 PixelPerch 备份，或者文件已损坏。
+This is no PixelPerch+ backup, or it is damaged.	这不是 PixelPerch+ 备份，或者文件已损坏。
 The backup couldn't be restored. Nothing was changed.	无法恢复备份。没有任何更改。
 What's new	更新内容
 Everything that changed in each version	每个版本的全部更新
@@ -958,7 +958,7 @@ cups	cups
 {} ml left today	{} ml left today
 {}% of daily goal - {} ml left	{}% of daily goal - {} ml left
 Start position	Start position
-Where PixelPerch Start opens on the screen	Where PixelPerch Start opens on the screen
+Where PixelPerch+ Start opens on the screen	Where PixelPerch+ Start opens on the screen
 Near Start button	Near Start button
 Center of screen	Center of screen
 {} - {}	{} - {}

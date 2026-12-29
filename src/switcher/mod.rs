@@ -268,7 +268,7 @@ impl Switcher {
     fn start(cfg: &Config, dev: &RenderDevice) -> std::result::Result<Switcher, String> {
         register_class();
         let inbox = unsafe {
-            GetModuleHandleW(None).and_then(|m| CreateWindowExW(WINDOW_EX_STYLE(0), CLASS, w!("PixelPerch Alt+Tab"), WS_POPUP, 0, 0, 0, 0, Some(HWND_MESSAGE), None, Some(m.into()), None))
+            GetModuleHandleW(None).and_then(|m| CreateWindowExW(WINDOW_EX_STYLE(0), CLASS, w!("PixelPerch+ Alt+Tab"), WS_POPUP, 0, 0, 0, 0, Some(HWND_MESSAGE), None, Some(m.into()), None))
         }
         .map_err(|e| e.to_string())?;
         let mut s = Switcher { keys: None, inbox, dev: dev.clone(), theme: cfg.active_theme().clone(), text: TextCache::default(), icons: HashMap::new(), news: channel(), list: Vec::new(), row: Row::default(), show: None, rests_left: 0, before: None, keeps_keys: winwatch::is_administrators };
@@ -638,7 +638,7 @@ impl Show {
         let r = monitor.rect;
         // Layered, so that clicks can go through it at the end.
         let ex = WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE | WS_EX_NOREDIRECTIONBITMAP | WS_EX_LAYERED;
-        let hwnd = unsafe { CreateWindowExW(ex, CLASS, w!("PixelPerch Alt+Tab"), WS_POPUP, r.left, r.top, r.width(), r.height(), None, None, Some(GetModuleHandleW(None)?.into()), None)? };
+        let hwnd = unsafe { CreateWindowExW(ex, CLASS, w!("PixelPerch+ Alt+Tab"), WS_POPUP, r.left, r.top, r.width(), r.height(), None, None, Some(GetModuleHandleW(None)?.into()), None)? };
         unsafe {
             let _ = SetLayeredWindowAttributes(hwnd, COLORREF(0), 255, LWA_ALPHA);
         }

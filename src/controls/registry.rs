@@ -69,7 +69,7 @@ mod tests {
     fn both_ways_write_the_same() {
         // A key of this run's own: another run of the tests at the same time
         // would delete it in the middle.
-        let path = HSTRING::from(format!(r"Software\PixelPerch test $a.b {}", std::process::id()));
+        let path = HSTRING::from(format!(r"Software\PixelPerch+ test $a.b {}", std::process::id()));
         let key = PCWSTR(path.as_ptr());
         let read = |name| {
             let (mut buf, mut len, mut kind) = ([0u8; 64], 64u32, REG_VALUE_TYPE(0));

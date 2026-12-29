@@ -111,7 +111,7 @@ fn task_lines(pinned: bool, windows: usize, end_task: bool) -> Vec<TaskLine> {
     v
 }
 
-/// A line of the dock's own right-click menu: PixelPerch's commands (also on
+/// A line of the dock's own right-click menu: PixelPerch+'s commands (also on
 /// the tray icon's menu, which can be hidden), with the dock's own between.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum DockLine {
@@ -201,7 +201,7 @@ fn windows_offers_end_task() -> bool {
 }
 
 /// The programs to end, each once, from the app's windows' (process id,
-/// program path). Never PixelPerch (`own`), and never Explorer: that would
+/// program path). Never PixelPerch+ (`own`), and never Explorer: that would
 /// take the desktop and taskbar down; its windows are closed instead.
 fn to_end(running: &[(u32, &str)], own: u32) -> Vec<u32> {
     let mut v: Vec<u32> = Vec::new();
@@ -628,7 +628,7 @@ impl Host {
     }
 
     /// Opens the app (a new window when it's running), or opens Settings
-    /// when the button belongs to PixelPerch itself (#223).
+    /// when the button belongs to PixelPerch+ itself (#223).
     pub(super) fn launch_group(&self, g: &Group) {
         let (own_exe, own_aumid) = own_identity();
         let pin_keys = self.pin_entry(g).map(|e| pins::keys_for(&e));
@@ -781,7 +781,7 @@ impl Host {
     }
 
     /// Right click on the dock itself, at (`x`, `y`) in bar `i` (client px).
-    /// PixelPerch's own commands are here as well as on the tray icon, so the
+    /// PixelPerch+'s own commands are here as well as on the tray icon, so the
     /// icon can be hidden without losing Settings, Pause, Restart and Quit.
     pub(super) fn dock_menu(&mut self, i: usize, x: i32, y: i32) {
         let hides = self.cfg.hiding() != BarHide::Off;
@@ -1328,7 +1328,7 @@ fn own_identity() -> &'static (String, Option<String>) {
     })
 }
 
-/// Whether a dock button's pin or open window belongs to this PixelPerch copy.
+/// Whether a dock button's pin or open window belongs to this PixelPerch+ copy.
 fn is_own_group(pin: Option<&PinKeys>, window: Option<&TaskWindow>, own_exe: &str, own_aumid: Option<&str>) -> bool {
     let own_win = TaskWindow { hwnd: 0, title: String::new(), aumid: own_aumid.map(str::to_string), exe: own_exe.to_string() };
     if pin.is_some_and(|p| matches_pin(&own_win, p)) {
@@ -1440,7 +1440,7 @@ mod tests {
     #[test]
     fn our_own_windows_take_the_icon_from_our_program() {
         let own = r"E:\app\pixelperch.exe";
-        let pkg = r"shell:AppsFolder\PixelPerch!App".to_string();
+        let pkg = r"shell:AppsFolder\PixelPerch+!App".to_string();
         // Someone else's app: pin, then its app id, then its program.
         assert_eq!(
             icon_order(Some("pin".into()), Some(pkg.clone()), r"C:\x.exe", own, None, None),
@@ -1537,8 +1537,8 @@ mod tests {
 
     #[test]
     fn pixelperchs_own_pin_or_window_is_recognised() {
-        let own_exe = r"C:\Users\me\AppData\Local\Programs\PixelPerch\pixelperch.exe";
-        let store_id = "Rover1218.PixelPerch_abc!PixelPerch";
+        let own_exe = r"C:\Users\me\AppData\Local\Programs\PixelPerch+\pixelperch.exe";
+        let store_id = "Rover1218.PixelPerch_abc!PixelPerch+";
         let exe_pin = PinKeys { aumid: None, exe: Some(own_exe.to_ascii_uppercase()) };
         let store_pin = PinKeys { aumid: Some(store_id.into()), exe: None };
         let other_pin = PinKeys { aumid: None, exe: Some(r"C:\Windows\notepad.exe".into()) };
@@ -1547,7 +1547,7 @@ mod tests {
         assert!(is_own_group(Some(&store_pin), None, own_exe, Some(store_id)));
         assert!(!is_own_group(Some(&other_pin), None, own_exe, Some(store_id)));
 
-        let own_win = TaskWindow { hwnd: 1, title: "PixelPerch Settings".into(), aumid: None, exe: own_exe.into() };
+        let own_win = TaskWindow { hwnd: 1, title: "PixelPerch+ Settings".into(), aumid: None, exe: own_exe.into() };
         let other_win = TaskWindow { hwnd: 2, title: "Notepad".into(), aumid: None, exe: r"C:\Windows\notepad.exe".into() };
         assert!(is_own_group(None, Some(&own_win), own_exe, None));
         assert!(!is_own_group(None, Some(&other_win), own_exe, None));

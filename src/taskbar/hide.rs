@@ -172,6 +172,8 @@ impl Hiding {
 /// Once open, keep the dock out across the entire gap to its calling
 /// edge. Use actual screen pixels, including rounding at fractional DPI.
 /// This strip is only for pointer checks, never a window or a click target.
+/// Unlike the trigger strip, it spans the whole edge so a small diagonal
+/// move through the gap does not tuck the dock.
 pub fn keep_open_strip(dock: RectI, screen: RectI, minimum: i32, side: Side) -> RectI {
     let gap = match side {
         Side::Bottom => screen.bottom - dock.bottom,
@@ -179,7 +181,13 @@ pub fn keep_open_strip(dock: RectI, screen: RectI, minimum: i32, side: Side) -> 
         Side::Left => dock.left - screen.left,
         Side::Right => screen.right - dock.right,
     };
-    strip_rect(dock, screen, minimum.max(gap), side)
+    let t = minimum.max(gap);
+    match side {
+        Side::Left => RectI { left: screen.left, right: screen.left + t, top: screen.top, bottom: screen.bottom },
+        Side::Right => RectI { left: screen.right - t, right: screen.right, top: screen.top, bottom: screen.bottom },
+        Side::Top => RectI { top: screen.top, bottom: screen.top + t, left: screen.left, right: screen.right },
+        Side::Bottom => RectI { top: screen.bottom - t, bottom: screen.bottom, left: screen.left, right: screen.right },
+    }
 }
 
 /// The strip of a tucked dock's window (physical px): `t` thick, against the
@@ -319,14 +327,17 @@ mod tests {
     }
 
     #[test]
-    fn the_gap_respects_side_dock_ends_and_flush_docks_keep_their_edge() {
+    fn the_keep_open_strip_spans_the_full_edge_while_the_trigger_stays_on_the_dock() {
         let left = RectI { left: 8, right: 58, ..DOCK };
         let right = RectI { left: 1862, right: 1912, ..DOCK };
         let top = RectI { left: 500, top: 8, right: 1000, bottom: 58 };
-        assert_eq!(keep_open_strip(left, SCREEN, 2, Side::Left), RectI { left: 0, right: 8, ..left });
-        assert_eq!(keep_open_strip(right, SCREEN, 2, Side::Right), RectI { left: 1912, right: 1920, ..right });
-        assert_eq!(keep_open_strip(top, SCREEN, 2, Side::Top), RectI { top: 0, bottom: 8, ..top });
-        assert_eq!(keep_open_strip(DOCK, SCREEN, 2, Side::Left), strip_rect(DOCK, SCREEN, 2, Side::Left));
+        assert_eq!(keep_open_strip(left, SCREEN, 2, Side::Left), RectI { left: 0, right: 8, top: 0, bottom: 1080 });
+        assert_eq!(keep_open_strip(right, SCREEN, 2, Side::Right), RectI { left: 1912, right: 1920, top: 0, bottom: 1080 });
+        assert_eq!(keep_open_strip(top, SCREEN, 2, Side::Top), RectI { left: 0, right: 1920, top: 0, bottom: 8 });
+        // The trigger strip still only covers the dock span on non-bottom sides.
+        assert_eq!(strip_rect(left, SCREEN, 2, Side::Left), RectI { left: 0, right: 2, ..left });
+        // A flush dock (no gap) still keeps at least the minimum strip.
+        assert_eq!(keep_open_strip(DOCK, SCREEN, 2, Side::Left), RectI { left: 0, right: 2, top: 0, bottom: 1080 });
     }
 
     #[test]

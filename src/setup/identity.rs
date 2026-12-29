@@ -1,4 +1,4 @@
-//! Windows shows an app's notifications only to apps with a *package
+﻿//! Windows shows an app's notifications only to apps with a *package
 //! identity*. A tiny signed package (package\pixelperch.msix, in this exe)
 //! gives pixelperch.exe one while it stays in its own folder. Windows takes
 //! the package once its certificate is trusted on this PC: the one thing
@@ -103,7 +103,7 @@ impl Store {
         }
     }
 
-    /// Takes every certificate of PixelPerch's out (earlier ones too): those
+    /// Takes every certificate of PixelPerch+'s out (earlier ones too): those
     /// whose subject is exactly ours. The search matches any subject that only
     /// contains the name, and those are left alone (GHSA-rfh6-5x47-2vq6).
     fn clear(&self) -> Result<()> {
@@ -304,3 +304,5 @@ mod tests {
         assert!(!same_folder(r"C:\A\PixelPerch", r"C:\A"));
     }
 }
+
+

@@ -202,6 +202,7 @@ impl Host {
         let out = b.hiding.place() == Place::Out;
         (out && pointer_in(b.rect))
             || (out && pointer_in(b.keep_open_strip()))
+            || (out && pointer_in(b.strip()))
             || self.flyout.as_ref().is_some_and(|f| f.bar == i)
             || self.peek.as_ref().is_some_and(|p| p.bar == i)
             || (out && menu_against(b.rect, b.monitor.rect))
